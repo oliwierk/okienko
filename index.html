@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Okienko Street Food – Zawiercie | Szama z okienka</title>
+  <meta name="description" content="Okienko Street Food Zawiercie – ciabatty, hot-dogi, burgery i pity prosto z okienka przy ul. Reymonta 4. Sprawdź menu, godziny otwarcia i dojazd. Zamów: 512 816 626.">
+  <meta name="keywords" content="street food Zawiercie, jedzenie Zawiercie, zapiekanki Zawiercie, burgery Zawiercie, hot-dogi Zawiercie, Okienko">
+  <meta property="og:title" content="Okienko Street Food – Zawiercie">
+  <meta property="og:description" content="Konkretna szama z okienka. Ciabatty, hot-dogi, burgery i pity. Ul. Reymonta 4, Zawiercie.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:image" content="img/lokal-ciabatta.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%230e0e0c'/><text x='50' y='72' font-size='62' text-anchor='middle' font-family='Arial Black' fill='%23ffe600'>O</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,700;0,900;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Okienko Street Food",
+    "servesCuisine": "Street food",
+    "priceRange": "$$",
+    "telephone": "+48 512 816 626",
+    "sameAs": ["https://www.facebook.com/OkienkoStreetFood"],
+    "image": "img/lokal-ciabatta.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Reymonta 4",
+      "addressLocality": "Zawiercie",
+      "postalCode": "42-400",
+      "addressCountry": "PL"
+    }
+  }
+  </script>
+
+  <style>
+    /* ============================================================
+       OKIENKO STREET FOOD — dark / industrial / neon yellow
+       ============================================================ */
+    :root {
+      --yellow: #ffe600;
+      --yellow-hot: #ffd000;
+      --bg: #0e0e0c;
+      --bg-2: #151513;
+      --bg-3: #1c1c19;
+      --ink: #edecdf;
+      --ink-dim: #8f8e82;
+      --line: #2a2a26;
+      --display: 'Anton', 'Arial Black', sans-serif;
+      --body: 'Archivo', 'Helvetica Neue', sans-serif;
+      --mono: 'IBM Plex Mono', 'Courier New', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection { background: var(--yellow); color: #131208; }
+
+    /* --- global grain overlay ------------------------------------ */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: .07;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* ============================================================
+       NAV
+       ============================================================ */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .8rem 1.2rem;
+      background: rgba(14, 14, 12, .88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      transform: translateY(-110%);
+      transition: transform .45s cubic-bezier(.2, .9, .3, 1);
+    }
+    .nav.is-visible { transform: translateY(0); }
+
+    .nav__logo {
+      font-family: var(--display);
+      font-size: 1.35rem;
+      letter-spacing: .05em;
+      color: var(--yellow);
+      text-decoration: none;
+      line-height: 1;
+    }
+    .nav__logo span { color: var(--ink); }
+
+    .nav__links {
+      display: flex;
+      gap: 1.6rem;
+      list-style: none;
+    }
+    .nav__links a {
+      font-family: var(--mono);
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .nav__links a:hover { color: var(--yellow); }
+
+    .nav__phone {
+      font-family: var(--mono);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      color: #131208;
+      background: var(--yellow);
+      text-decoration: none;
+      padding: .55rem .9rem;
+      border: 2px solid var(--yellow);
+      transition: background .2s, color .2s;
+      white-space: nowrap;
+    }
+    .nav__phone:hover { background: transparent; color: var(--yellow); }
+
+    @media (max-width: 720px) {
+      .nav__links { display: none; }
+    }
+
+    /* ============================================================
+       HERO — zamknięte okienko + roleta otwierana scrollem
+       ============================================================ */
+    .hero { height: 260vh; position: relative; }
+
+    .hero__sticky {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+    }
+
+    /* ---- wnętrze okienka (za roletą) ---- */
+    .hero__inside {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 5rem 1.5rem 3rem;
+      background:
+        radial-gradient(ellipse 90% 60% at 50% 118%, rgba(255, 230, 0, .13), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 50% -10%, rgba(255, 230, 0, .05), transparent 60%),
+        var(--bg);
+    }
+
+    .hero__neon {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: .85rem;
+      letter-spacing: .55em;
+      text-indent: .55em;
+      color: var(--yellow);
+      border: 2px solid var(--yellow);
+      border-radius: 4px;
+      padding: .5rem 1.1rem;
+      margin-bottom: 2.2rem;
+      text-shadow: 0 0 8px rgba(255, 230, 0, .9), 0 0 26px rgba(255, 230, 0, .45);
+      box-shadow: 0 0 14px rgba(255, 230, 0, .35), inset 0 0 12px rgba(255, 230, 0, .18);
+      animation: neonFlicker 5s infinite;
+    }
+
+    @keyframes neonFlicker {
+      0%, 100% { opacity: 1; }
+      3% { opacity: .4; }
+      5% { opacity: 1; }
+      42% { opacity: 1; }
+      44% { opacity: .55; }
+      46% { opacity: 1; }
+      71% { opacity: 1; }
+      72% { opacity: .7; }
+      73% { opacity: 1; }
+    }
+
+    .hero__title {
+      font-family: var(--display);
+      font-size: clamp(4rem, 16vw, 12.5rem);
+      line-height: .9;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .hero__title .ttl-yellow {
+      display: block;
+      color: var(--yellow);
+      text-shadow: 0 0 40px rgba(255, 230, 0, .3);
+    }
+
+    .hero__sub {
+      font-family: var(--mono);
+      font-size: clamp(.72rem, 2.3vw, .95rem);
+      letter-spacing: .35em;
+      text-indent: .35em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      margin-top: 1.4rem;
+    }
+    .hero__sub b { color: var(--yellow); font-weight: 600; }
+
+    .hero__tagline {
+      max-width: 34rem;
+      margin-top: 1.6rem;
+      color: var(--ink-dim);
+      font-size: 1.02rem;
+    }
+
+    .hero__cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .9rem;
+      margin-top: 2.4rem;
+    }
+
+    .btn {
+      font-family: var(--mono);
+      font-size: .82rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: .95rem 1.7rem;
+      border: 2px solid var(--yellow);
+      transition: transform .15s, background .2s, color .2s, box-shadow .2s;
+    }
+    .btn--solid { background: var(--yellow); color: #131208; }
+    .btn--solid:hover { box-shadow: 0 0 26px rgba(255, 230, 0, .45); transform: translateY(-2px); }
+    .btn--ghost { color: var(--yellow); background: transparent; }
+    .btn--ghost:hover { background: var(--yellow); color: #131208; transform: translateY(-2px); }
+
+    /* ---- ROLETA ---- */
+    .shutter {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      will-change: transform;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background:
+        repeating-linear-gradient(180deg,
+          #26261f 0px, #2e2e27 7px,
+          #21211b 13px, #191914 15px,
+          #26261f 16px),
+        #21211b;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .8);
+    }
+    /* boczne prowadnice + sheen */
+    .shutter::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.65) 0, transparent 4%, transparent 96%, rgba(0,0,0,.65) 100%),
+        linear-gradient(115deg, transparent 30%, rgba(255,255,255,.04) 45%, transparent 60%);
+      pointer-events: none;
+    }
+    /* listwa dolna */
+    .shutter::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 26px;
+      background: linear-gradient(180deg, #383830, #17170f);
+      border-top: 2px solid #454538;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .9);
+    }
+
+    .shutter__tag {
+      position: relative;
+      text-align: center;
+    }
+
+    .shutter__logo {
+      font-family: var(--display);
+      font-size: clamp(3.2rem, 13vw, 10rem);
+      line-height: .95;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+      color: var(--yellow);
+      /* podświetlony szyld */
+      text-shadow:
+        0 0 18px rgba(255, 230, 0, .45),
+        0 0 60px rgba(255, 230, 0, .22);
+    }
+
+    .shutter__logo-sub {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: clamp(.68rem, 2vw, .95rem);
+      letter-spacing: .5em;
+      text-indent: .5em;
+      text-transform: uppercase;
+      color: var(--ink);
+      opacity: .85;
+      margin-top: .8rem;
+    }
+
+    .shutter__closed {
+      position: absolute;
+      top: clamp(1.2rem, 5vh, 3rem);
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: var(--mono);
+      font-size: .74rem;
+      font-weight: 600;
+      letter-spacing: .3em;
+      text-indent: .3em;
+      text-transform: uppercase;
+      color: #131208;
+      background: var(--ink);
+      padding: .5rem 1rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, .45);
+      white-space: nowrap;
+    }
+
+    .shutter__hint {
+      position: absolute;
+      bottom: clamp(2.6rem, 8vh, 4.5rem);
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5rem;
+      font-family: var(--mono);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .28em;
+      text-indent: .28em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      text-shadow: 0 0 10px rgba(255, 230, 0, .6);
+      white-space: nowrap;
+    }
+    .shutter__hint svg {
+      animation: hintBounce 1.4s cubic-bezier(.45, 0, .55, 1) infinite;
+    }
+    @keyframes hintBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(9px); }
+    }
+
+    /* ============================================================
+       LED TICKER
+       ============================================================ */
+    .marquee {
+      background: #0b0b09;
+      overflow: hidden;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      z-index: 5;
+    }
+    .marquee__track {
+      display: flex;
+      width: max-content;
+      animation: marquee 32s linear infinite;
+    }
+    .marquee__track span {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: clamp(.76rem, 1.8vw, .92rem);
+      text-transform: uppercase;
+      letter-spacing: .3em;
+      color: var(--yellow);
+      text-shadow: 0 0 10px rgba(255, 230, 0, .55);
+      padding: .85rem 0;
+      white-space: nowrap;
+    }
+    @keyframes marquee {
+      to { transform: translateX(-50%); }
+    }
+
+    /* ============================================================
+       SEKCJE — wspólne
+       ============================================================ */
+    .section {
+      max-width: 72rem;
+      margin: 0 auto;
+      padding: clamp(4.5rem, 10vw, 8rem) 1.5rem;
+    }
+
+    .section__head {
+      display: flex;
+      align-items: baseline;
+      gap: 1.2rem;
+      margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
+    }
+
+    .section__no {
+      font-family: var(--mono);
+      font-size: .85rem;
+      color: var(--yellow);
+      letter-spacing: .1em;
+      white-space: nowrap;
+    }
+
+    .section__title {
+      font-family: var(--display);
+      font-size: clamp(2.6rem, 8vw, 5.5rem);
+      line-height: .95;
+      text-transform: uppercase;
+      letter-spacing: .01em;
+      color: var(--ink);
+      position: relative;
+    }
+    .section__title em {
+      font-style: normal;
+      color: var(--yellow);
+      text-shadow: 0 0 30px rgba(255, 230, 0, .25);
+    }
+
+    /* reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .6s ease, transform .6s cubic-bezier(.2, .8, .3, 1);
+      transition-delay: var(--d, 0s);
+    }
+    .reveal.is-in { opacity: 1; transform: none; }
+
+    /* ============================================================
+       MENU
+       ============================================================ */
+    .menu { position: relative; }
+    /* subtelny "beton" w tle sekcji menu */
+    .menu::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 40% 30% at 15% 20%, rgba(255,255,255,.015), transparent),
+        radial-gradient(ellipse 50% 40% at 85% 70%, rgba(255,255,255,.02), transparent);
+    }
+
+    /* układ kolumnowy: karty trzymają naturalną wysokość,
+       kolumny równoważą się same */
+    .menu__grid {
+      columns: 2;
+      column-gap: 2.5rem;
+    }
+    @media (max-width: 860px) {
+      .menu__grid { columns: 1; }
+    }
+
+    .menu__cat {
+      border: 1px solid var(--line);
+      background: linear-gradient(160deg, var(--bg-2), var(--bg));
+      padding: 1.8rem 1.6rem 1.4rem;
+      position: relative;
+      break-inside: avoid;
+      margin-bottom: 2.5rem;
+    }
+    .menu__cat::before {
+      content: '';
+      position: absolute;
+      top: -3px; left: 1.2rem;
+      width: 3.6rem; height: 6px;
+      background: var(--yellow);
+    }
+
+    .menu__cat-name {
+      font-family: var(--display);
+      font-size: 1.7rem;
+      text-transform: uppercase;
+      letter-spacing: .03em;
+      color: var(--yellow);
+      margin-bottom: .3rem;
+    }
+
+    .menu__cat-note {
+      font-family: var(--mono);
+      font-size: .72rem;
+      letter-spacing: .08em;
+      color: var(--ink-dim);
+      margin-bottom: 1.2rem;
+    }
+
+    .menu__item {
+      padding: .85rem 0;
+      border-bottom: 1px dashed var(--line);
+    }
+    .menu__item:last-child { border-bottom: none; }
+
+    .menu__row {
+      display: flex;
+      align-items: baseline;
+      gap: .6rem;
+    }
+    .menu__name {
+      font-weight: 700;
+      font-size: 1.02rem;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+    }
+    .menu__dots {
+      flex: 1;
+      border-bottom: 2px dotted var(--line);
+      transform: translateY(-4px);
+    }
+    .menu__price {
+      font-family: var(--mono);
+      font-weight: 600;
+      color: var(--yellow);
+      white-space: nowrap;
+    }
+    .menu__desc {
+      font-size: .85rem;
+      color: var(--ink-dim);
+      margin-top: .2rem;
+    }
+    .menu__hot {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: .62rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      color: #131208;
+      background: var(--yellow);
+      padding: .1rem .4rem;
+      margin-left: .45rem;
+      transform: translateY(-2px);
+    }
+
+    .menu__chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+    }
+    .menu__chip {
+      font-family: var(--mono);
+      font-size: .74rem;
+      letter-spacing: .03em;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      background: var(--bg-3);
+      padding: .3rem .6rem;
+      white-space: nowrap;
+    }
+    .menu__chip b {
+      color: var(--yellow);
+      font-weight: 600;
+    }
+
+    .menu__note {
+      margin-top: 2.2rem;
+      font-family: var(--mono);
+      font-size: .78rem;
+      color: var(--ink-dim);
+      letter-spacing: .04em;
+    }
+    .menu__note b { color: var(--yellow); font-weight: 600; }
+
+    /* ============================================================
+       O NAS
+       ============================================================ */
+    .about__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .about__grid { grid-template-columns: 1fr; }
+    }
+
+    .about__lead {
+      font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+    .about__lead em {
+      font-style: normal;
+      color: var(--yellow);
+      font-weight: 700;
+    }
+
+    .about__text {
+      margin-top: 1.4rem;
+      color: var(--ink-dim);
+    }
+
+    .about__facts {
+      list-style: none;
+      margin-top: 2.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: .7rem;
+    }
+    .about__facts li {
+      display: flex;
+      align-items: baseline;
+      gap: .8rem;
+      font-family: var(--mono);
+      font-size: .85rem;
+      letter-spacing: .04em;
+    }
+    .about__facts li::before {
+      content: '★';
+      color: var(--yellow);
+      flex: none;
+    }
+
+    /* kolaż zdjęć */
+    .about__photos {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 1.3rem;
+    }
+    .about__photo {
+      position: relative;
+      background: var(--bg-3);
+      border: 1px solid var(--line);
+      padding: .55rem .55rem 2.1rem;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .4);
+    }
+    .about__photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.05) contrast(1.03);
+    }
+    .about__photo figcaption {
+      position: absolute;
+      left: .7rem;
+      bottom: .5rem;
+      font-family: var(--mono);
+      font-size: .66rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+    }
+    .about__photo--tall { grid-row: 1 / 3; }
+    .about__photo--tall img { aspect-ratio: 3 / 4; }
+    .about__photo:nth-child(2) img { aspect-ratio: 16 / 10; }
+    .about__photo:nth-child(3) img { aspect-ratio: 16 / 12; }
+
+    /* ============================================================
+       DOJAZD / KONTAKT
+       ============================================================ */
+    .visit__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3rem;
+      align-items: stretch;
+    }
+    @media (max-width: 860px) {
+      .visit__grid { grid-template-columns: 1fr; }
+    }
+
+    .visit__card { display: flex; flex-direction: column; gap: 2rem; }
+
+    .visit__block h3 {
+      font-family: var(--mono);
+      font-size: .74rem;
+      font-weight: 600;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: .7rem;
+    }
+
+    .visit__big {
+      font-family: var(--display);
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      line-height: 1.15;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .visit__big a { color: inherit; text-decoration: none; transition: color .2s; }
+    .visit__big a:hover { color: var(--yellow); }
+
+    .visit__hours {
+      list-style: none;
+      font-family: var(--mono);
+      font-size: .92rem;
+    }
+    .visit__hours li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .45rem 0;
+      border-bottom: 1px dashed var(--line);
+    }
+    .visit__hours li span:last-child { color: var(--yellow); font-weight: 600; }
+
+    .visit__map {
+      position: relative;
+      min-height: 24rem;
+      border: 1px solid var(--line);
+      background: var(--bg-2);
+    }
+    .visit__map iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      /* ciemny motyw mapy */
+      filter: invert(92%) hue-rotate(185deg) saturate(.35) brightness(.9) contrast(.95);
+    }
+    .visit__map-tag {
+      position: absolute;
+      z-index: 2;
+      top: -.9rem;
+      right: 1.2rem;
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: .72rem;
+      letter-spacing: .22em;
+      text-indent: .22em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      background: var(--bg);
+      border: 2px solid var(--yellow);
+      border-radius: 4px;
+      padding: .4rem .8rem;
+      text-shadow: 0 0 8px rgba(255, 230, 0, .8);
+      box-shadow: 0 0 14px rgba(255, 230, 0, .3), inset 0 0 10px rgba(255, 230, 0, .12);
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .footer {
+      border-top: 1px solid var(--line);
+      background: var(--bg-2);
+      padding: 2.6rem 1.5rem;
+    }
+    .footer__inner {
+      max-width: 72rem;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.4rem;
+    }
+    .footer__logo {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      color: var(--yellow);
+      letter-spacing: .04em;
+    }
+    .footer__logo span { color: var(--ink); }
+
+    .footer__social {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+    }
+    .footer__social a {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      font-family: var(--mono);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-decoration: none;
+      color: var(--yellow);
+      border: 2px solid var(--yellow);
+      padding: .55rem .9rem;
+      transition: background .2s, color .2s, transform .15s;
+    }
+    .footer__social a:hover {
+      background: var(--yellow);
+      color: #131208;
+      transform: translateY(-2px);
+    }
+    .footer__social svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+
+    .footer__copy {
+      width: 100%;
+      font-family: var(--mono);
+      font-size: .72rem;
+      letter-spacing: .08em;
+      color: var(--ink-dim);
+    }
+
+    /* ============================================================
+       REDUCED MOTION
+       ============================================================ */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero { height: auto; }
+      .hero__sticky { position: relative; height: auto; min-height: 100vh; }
+      .shutter { display: none; }
+      .hero__inside { position: relative; min-height: 100vh; }
+      .marquee__track, .shutter__hint svg, .hero__neon { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .nav { transform: translateY(0); transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAV ==================== -->
+  <nav class="nav" id="nav" aria-label="Nawigacja główna">
+    <a class="nav__logo" href="#top">OKIEN<span>KO</span></a>
+    <ul class="nav__links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#o-nas">O nas</a></li>
+      <li><a href="#dojazd">Jak dojechać</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="nav__phone" href="tel:+48512816626">☎ 512 816 626</a>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="top">
+    <div class="hero__sticky">
+
+      <!-- wnętrze okienka -->
+      <div class="hero__inside">
+        <div class="hero__neon">CZYNNE</div>
+        <h1 class="hero__title">
+          Szama<br>
+          <span class="ttl-yellow">z okienka</span>
+        </h1>
+        <p class="hero__sub">Okienko <b>•</b> Street Food <b>•</b> Zawiercie</p>
+        <p class="hero__tagline">
+          Ciabatty na pół metra, hot-dogi, burgery i pity. Składane na miejscu,
+          wydawane prosto z okienka przy Reymonta 4. Podchodzisz, zamawiasz, jesz.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#menu">Zobacz menu</a>
+          <a class="btn btn--ghost" href="tel:+48512816626">Zadzwoń i zamów</a>
+        </div>
+      </div>
+
+      <!-- roleta -->
+      <div class="shutter" id="shutter" aria-hidden="true">
+        <div class="shutter__closed">Zaraz otwieramy…</div>
+        <div class="shutter__tag">
+          <div class="shutter__logo">Okienko</div>
+          <div class="shutter__logo-sub">Street Food • Zawiercie</div>
+        </div>
+        <div class="shutter__hint">
+          <span>Przewiń, żeby otworzyć</span>
+          <svg width="18" height="22" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+            <path d="M9 1v17M2 12l7 7 7-7"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==================== MARQUEE ==================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span>Ciabatty&nbsp;•&nbsp;Hot-Dogi&nbsp;•&nbsp;Burgery&nbsp;•&nbsp;Pity&nbsp;•&nbsp;Frytki&nbsp;•&nbsp;Świeża szama&nbsp;•&nbsp;Zawiercie&nbsp;•&nbsp;Na miejscu i na wynos&nbsp;•&nbsp;</span>
+      <span>Ciabatty&nbsp;•&nbsp;Hot-Dogi&nbsp;•&nbsp;Burgery&nbsp;•&nbsp;Pity&nbsp;•&nbsp;Frytki&nbsp;•&nbsp;Świeża szama&nbsp;•&nbsp;Zawiercie&nbsp;•&nbsp;Na miejscu i na wynos&nbsp;•&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ==================== MENU ==================== -->
+  <section class="section menu" id="menu">
+    <div class="section__head reveal">
+      <span class="section__no">01 /</span>
+      <h2 class="section__title">Karta <em>szamy</em></h2>
+    </div>
+
+    <div class="menu__grid">
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Ciabatty (zapiekanki)</h3>
+        <p class="menu__cat-note">mała 28 cm / duża 38 cm</p>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Tradycyjna</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">20 / 28 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Szynką</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 / 35 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, szynka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Salami</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 / 35 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, salami, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Kiełbasą</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 / 35 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, kiełbasa krakowska, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Boczkiem</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 / 35 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, boczek, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Kurczakiem</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 40 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, filet z kurczaka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Szarpaną Wieprzowiną</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 40 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, szarpana wieprzowina, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Mix Mięs</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 40 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szczypior/roszponka, filet z kurczaka, szarpana wieprzowina, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Mix Wędlin</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 40 zł</span>
+          </div>
+          <p class="menu__desc">Ser, pieczarki, szynka, krakowska sucha, boczek/salami, szczypior/roszponka, sos</p>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Hot-Dogi</h3>
+        <p class="menu__cat-note">mały / duży</p>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hot-Dog z Parówkami</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">25 / 35 zł</span>
+          </div>
+          <p class="menu__desc">Parówki wieprzowe, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hot-Dog z Kiełbaskami Drobiowymi</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">27 / 39 zł</span>
+          </div>
+          <p class="menu__desc">Kiełbaski drobiowe, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, cebulka prażona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hot-Dog z Kiełbaskami Wieprzowymi</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">27 / 39 zł</span>
+          </div>
+          <p class="menu__desc">Kiełbaski wieprzowe, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Chicken-Dog</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">39 zł</span>
+          </div>
+          <p class="menu__desc">Kurczak, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Chicken-Dog VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">43 zł</span>
+          </div>
+          <p class="menu__desc">Kurczak, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Z Szarpaną-Dog</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">39 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Z Szarpaną-Dog VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">43 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hot-Dog Mix Mięs</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">39 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, dymka/szczypior/roszponka, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hot-Dog Mix Mięs VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">43 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, dymka/szczypior/roszponka, sos</p>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Hamburgery</h3>
+        <p class="menu__cat-note">pojedynczy / podwójny</p>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Hamburger</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">18 / 23 zł</span>
+          </div>
+          <p class="menu__desc">Mięso wieprzowo-drobiowe, cebula czerwona, pomidor, ogórek zielony i konserwowy, sałata lodowa, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Cheeseburger</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">20 / 25 zł</span>
+          </div>
+          <p class="menu__desc">Mięso wieprzowo-drobiowe, cebula czerwona, pomidor, ogórek zielony i konserwowy, sałata lodowa, ser, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Chickenburger</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">32 / 39 zł</span>
+          </div>
+          <p class="menu__desc">Filet z kurczaka, cebula czerwona, pomidor, ogórek zielony i konserwowy, sałata lodowa, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Chickenburger VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 43 zł</span>
+          </div>
+          <p class="menu__desc">Filet z kurczaka, cebula czerwona, pomidor, ogórek zielony i konserwowy, sałata lodowa, pieczarki, ser, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpana Burger</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">32 / 39 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, sałata lodowa, ogórek zielony, ogórek konserwowy/kiszony, pomidor, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpana Burger VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 43 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, ser, pieczarki, sałata lodowa, ogórek zielony, ogórek konserwowy/kiszony, pomidor, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Burger Mix Mięs</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">32 / 39 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Burger Mix Mięs VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 / 43 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, sos</p>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Bułki z Farszem (zapiekane)</h3>
+        <p class="menu__cat-note">mała / duża</p>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Szarpaną Wieprzowiną</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">34 / 50 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Kurczakiem</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">34 / 50 zł</span>
+          </div>
+          <p class="menu__desc">Kurczak, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Szarpaną Wieprzowiną VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">36 / 55 zł</span>
+          </div>
+          <p class="menu__desc">Szarpana wieprzowina, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta z Kurczakiem VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">36 / 55 zł</span>
+          </div>
+          <p class="menu__desc">Kurczak, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony i konserwowy, cebula czerwona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Mix Mięs</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">34 / 50 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Ciabatta Mix Mięs VIP</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">36 / 55 zł</span>
+          </div>
+          <p class="menu__desc">Polędwiczki z kurczaka, szarpana wieprzowina, pieczarki, ser, sałata lodowa, pomidor, ogórek zielony, ogórek konserwowy/kiszony, cebula czerwona, cebulka prażona, sos</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Bułka z Farszem Pieczarkowym</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">18 zł</span>
+          </div>
+          <p class="menu__desc">Pieczarki, cebula</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Bułka z Farszem Pieczarkowym i Serem</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">20 zł</span>
+          </div>
+          <p class="menu__desc">Pieczarki, cebula, ser</p>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Pity</h3>
+        <p class="menu__cat-note">w chlebku arabskim</p>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpana Wieprzowina w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpana wieprzowina, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpana Wieprzowina VIP w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpana wieprzowina, pieczarki, ser, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpany Kurczak w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpany kurczak, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Szarpany Kurczak VIP w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpany kurczak, pieczarki, ser, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Mix Mięs w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">30 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpana wieprzowina, szarpany kurczak, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Mix Mięs VIP w Placku</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">35 zł</span>
+          </div>
+          <p class="menu__desc">Chlebek arabski, szarpana wieprzowina, szarpany kurczak, pieczarki, ser, sałata lodowa i pekińska, pomidor, ogórek zielony i konserwowy, cebula czerwona, sosy</p>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Frytki</h3>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Frytki 100 g</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">12 zł</span>
+          </div>
+        </div>
+        <div class="menu__item">
+          <div class="menu__row">
+            <span class="menu__name">Frytki 200 g</span>
+            <span class="menu__dots"></span>
+            <span class="menu__price">18 zł</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Sosy</h3>
+        <p class="menu__cat-note">do wyboru do każdej szamy</p>
+        <div class="menu__chips">
+          <span class="menu__chip">Czosnkowy</span>
+          <span class="menu__chip">Chrzanowy</span>
+          <span class="menu__chip">1000 wysp</span>
+          <span class="menu__chip">Hamburgerowy</span>
+          <span class="menu__chip">Ziołowy</span>
+          <span class="menu__chip">Pomidorowy ostry</span>
+          <span class="menu__chip">Pomidorowy łagodny</span>
+          <span class="menu__chip">Musztarda</span>
+          <span class="menu__chip">Ketchup</span>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Napoje</h3>
+        <div class="menu__chips">
+          <span class="menu__chip">Coca-Cola</span>
+          <span class="menu__chip">Pepsi</span>
+          <span class="menu__chip">Fanta</span>
+          <span class="menu__chip">Mirinda</span>
+          <span class="menu__chip">Sprite</span>
+          <span class="menu__chip">7up</span>
+          <span class="menu__chip">Kropla Beskidu</span>
+          <span class="menu__chip">FuzeTea</span>
+          <span class="menu__chip">Lipton</span>
+          <span class="menu__chip">Burn</span>
+        </div>
+      </div>
+
+      <div class="menu__cat reveal">
+        <h3 class="menu__cat-name">Dodatki</h3>
+        <p class="menu__cat-note">dorzuć do zamówienia</p>
+        <div class="menu__chips">
+          <span class="menu__chip">Ser <b>3 zł</b></span>
+          <span class="menu__chip">Jalapeño <b>2 zł</b></span>
+          <span class="menu__chip">Pomidor <b>3 zł</b></span>
+          <span class="menu__chip">Kotlet hamburger <b>2,50 zł</b></span>
+          <span class="menu__chip">Oliwki <b>2 zł</b></span>
+          <span class="menu__chip">Ogórek konserwowy <b>2 zł</b></span>
+          <span class="menu__chip">Ogórek zielony <b>2 zł</b></span>
+          <span class="menu__chip">Prażona cebulka <b>2 zł</b></span>
+          <span class="menu__chip">Czerwona cebula <b>2 zł</b></span>
+          <span class="menu__chip">Szarpana wieprzowina 100 g <b>12,50 zł</b></span>
+          <span class="menu__chip">Filet z kurczaka 100 g <b>12,50 zł</b></span>
+          <span class="menu__chip">Salami <b>4 zł</b></span>
+          <span class="menu__chip">Kukurydza <b>2 zł</b></span>
+          <span class="menu__chip">Boczek <b>4 zł</b></span>
+          <span class="menu__chip">Szynka <b>4 zł</b></span>
+          <span class="menu__chip">Krakowska sucha <b>4 zł</b></span>
+          <span class="menu__chip">Sos <b>3 zł</b></span>
+        </div>
+      </div>
+    </div>
+
+    <p class="menu__note reveal">
+      <b>★</b> Dwie ceny przy pozycji = dwa rozmiary (mała / duża).
+      Aktualności i szamę dnia łap na naszym
+      <a href="https://www.facebook.com/OkienkoStreetFood" target="_blank" rel="noopener" style="color:var(--yellow)">Facebooku</a>.
+    </p>
+  </section>
+
+  <!-- ==================== O NAS ==================== -->
+  <section class="section" id="o-nas">
+    <div class="section__head reveal">
+      <span class="section__no">02 /</span>
+      <h2 class="section__title">O <em>nas</em></h2>
+    </div>
+
+    <div class="about__grid">
+      <div>
+        <p class="about__lead reveal">
+          Okienko to dokładnie to, co słyszysz: okienko, z którego wyjeżdża
+          <em>konkretna szama</em>. Bez kelnerów, bez zadęcia, bez czekania godzinami.
+        </p>
+        <p class="about__text reveal" style="--d:.08s">
+          Ciabatty na 28 i 38 centymetrów, hot-dogi, burgery, bułki z farszem i pity
+          w chlebku arabskim. Wszystko składamy na miejscu przy Reymonta 4, na świeżym
+          pieczywie i porządnym mięsie. Szarpana wieprzowina i szarpany kurczak to nasza
+          specjalność, a do każdej szamy wybierasz sos z dziewięciu autorskich opcji.
+        </p>
+        <p class="about__text reveal" style="--d:.14s">
+          Podchodzisz, zamawiasz, odbierasz. I już wiesz, czemu pół Zawiercia
+          je z papieru gazetowego.
+        </p>
+        <ul class="about__facts reveal" style="--d:.2s">
+          <li>Dwa rozmiary ciabatty: 28 / 38 cm</li>
+          <li>9 sosów do wyboru, zawsze w cenie</li>
+          <li>Szama na miejscu i na wynos</li>
+        </ul>
+      </div>
+
+      <div class="about__photos">
+        <figure class="about__photo about__photo--tall reveal">
+          <img src="img/lokal-ciabatta.jpg" alt="Ciabatta salami na papierze gazetowym na tle lokalu Okienko" loading="lazy">
+          <figcaption>Ciabatta Salami</figcaption>
+        </figure>
+        <figure class="about__photo reveal" style="--d:.1s">
+          <img src="img/zapiekanka-szarpana.jpg" alt="Zapiekanka z szarpaną wieprzowiną, serem i szczypiorkiem" loading="lazy">
+          <figcaption>Z Szarpaną Wieprzowiną</figcaption>
+        </figure>
+        <figure class="about__photo reveal" style="--d:.18s">
+          <img src="img/zapiekanka-mix.jpg" alt="Zapiekanka mix mięs z serem, sosami i szczypiorkiem" loading="lazy">
+          <figcaption>Mix Mięs</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DOJAZD & KONTAKT ==================== -->
+  <section class="section" id="dojazd">
+    <div class="section__head reveal">
+      <span class="section__no">03 /</span>
+      <h2 class="section__title">Jak <em>dojechać</em></h2>
+    </div>
+
+    <div class="visit__grid">
+      <div class="visit__card" id="kontakt">
+        <div class="visit__block reveal">
+          <h3>Adres</h3>
+          <p class="visit__big">ul. Reymonta 4<br>42-400 Zawiercie</p>
+        </div>
+        <div class="visit__block reveal" style="--d:.08s">
+          <h3>Zamówienia</h3>
+          <p class="visit__big"><a href="tel:+48512816626">512 816 626</a></p>
+        </div>
+        <div class="visit__block reveal" style="--d:.16s">
+          <h3>Godziny otwarcia</h3>
+          <ul class="visit__hours">
+            <li><span>Pon – Czw</span><span>12:00 – 21:00</span></li>
+            <li><span>Pt – Sob</span><span>12:00 – 23:00</span></li>
+            <li><span>Niedziela</span><span>13:00 – 21:00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="visit__map reveal" style="--d:.1s">
+        <span class="visit__map-tag">TU JESTEŚMY</span>
+        <iframe
+          title="Mapa dojazdu — Okienko Street Food, ul. Reymonta 4, Zawiercie"
+          src="https://www.google.com/maps?q=ul.+Reymonta+4,+42-400+Zawiercie&z=16&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">OKIEN<span>KO</span></div>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/OkienkoStreetFood" target="_blank" rel="noopener" aria-label="Okienko na Facebooku">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.4V13h2.7v8h3.4z"/>
+          </svg>
+          /OkienkoStreetFood
+        </a>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Okienko Street Food, Zawiercie. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== JS ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---- roleta: pozycja sterowana scrollem ---- */
+      var hero = document.querySelector('.hero');
+      var shutter = document.getElementById('shutter');
+      var nav = document.getElementById('nav');
+      var ticking = false;
+
+      function update() {
+        ticking = false;
+        var vh = window.innerHeight;
+        var range = hero.offsetHeight - vh;      // dystans scrolla, na którym roleta jedzie w górę
+        var progress = Math.min(Math.max(window.scrollY / range, 0), 1);
+
+        if (!reducedMotion && shutter) {
+          shutter.style.transform = 'translateY(' + (-progress * 104) + '%)';
+        }
+        // pokaż nawigację, gdy okienko prawie otwarte
+        nav.classList.toggle('is-visible', progress > 0.85);
+      }
+
+      function onScroll() {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(update);
+        }
+      }
+
+      if (reducedMotion) {
+        nav.classList.add('is-visible');
+      } else {
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll);
+        update();
+      }
+
+      /* ---- reveal przy scrollu ---- */
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reducedMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-in');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      /* ---- rok w stopce ---- */
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
